@@ -1,0 +1,87 @@
+[ 
+  {
+    "id": 1,
+    "nome": "KLT Pizzaria",
+    "logo": "/images/01/logo.jpg",
+    "categorias": [
+      {
+        "id": 1,
+        "nome": "Pizzas",
+        "produtos": [
+          {
+            "nome": "Pizza de Calabresa",
+            "descricao": "Mussarela, calabresa e cebola",
+            "preco": 45.00,
+            "imagem": "/images/01/pizza-calabresa.jpg"
+          },
+          {
+            "nome": "Pizza Portuguesa",
+            "descricao": "Mussarela, presunto, ovo e cebola",
+            "preco": 50.00,
+            "imagem": "/images/01/pizza-portuguesa.jpg"
+          },
+          {
+            "nome": "Pizza 4 Queijos",
+            "descricao": "Mussarela, Provolone, Parmesão e Gorgonzola",
+            "preco": 50.00,
+            "imagem": "/images/01/4-queijos.jpg"
+          },
+          {
+            "nome": "Pizza de Frango",
+            "descricao": "Frnago desfiado com mussarela",
+            "preco": 45.00,
+            "imagem": "/images/01/pizza-frango.jpg"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "nome": "Bebidas",
+        "produtos": [
+          {
+            "nome": "Coca-Cola Zero Lata",
+            "descricao": "350ml gelada",
+            "preco": 6.00,
+            "imagem": "/images/01/coca-lata-zero.jpg"
+          },
+          {
+            "nome": "Coca-Cola Lata",
+            "descricao": "350ml gelada",
+            "preco": 6.00,
+            "imagem": "/images/01/coca-lata.jpg"
+          },
+          {
+            "nome": "Água mineral sem gás",
+            "descricao": "510ml gelada",
+            "preco": 3.00,
+            "imagem": "/images/01/agua-mineral.jpg"
+          },
+          {
+            "nome": "Água mineral com gás",
+            "descricao": "510ml gelada",
+            "preco": 4.00,
+            "imagem": "/images/01/agua-mineral-com-gas.jpg"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "nome": "Sobremesas",
+        "produtos": [
+          {
+            "nome": "Sorvete de banana",
+            "descricao": "Sorvete de banana com pedaços de banana",
+            "preco": 16.90,
+            "imagem": "/images/01/sorvete-de-banana.jpg"
+          },
+          {
+            "nome": "Petit gateau",
+            "descricao": "Bolo de chocolate cremoso com duas bolinhas de sorvete de sua escolha",
+            "preco": 23.90,
+            "imagem": "/images/01/petit-gateau.jpg"
+          }
+        ]
+      }
+    ]
+  }
+]
